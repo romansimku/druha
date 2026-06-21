@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh auth *)",
+      "Bash(git --version)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git -c user.email=ondra@simku.cz -c user.name=romansimku commit -q -m 'Add simple HTML page *)",
+      "Bash(gh repo *)",
+      "Bash(git -c user.email=roman@simku.cz -c user.name=romansimku commit -q -m 'Change page to dark theme *)",
+      "Bash(git push *)"
+    ]
+  }
+}
